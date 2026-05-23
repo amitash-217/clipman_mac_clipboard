@@ -8,10 +8,12 @@
 import SwiftUI
 
 @main
-struct clipmanApp: App {
+struct ClipboardHistoryApp: App {
+    @NSApplicationDelegateAdaptor(AppDelegate.self) var appDelegate
+    
     var body: some Scene {
-        WindowGroup {
-            ContentView()
+        Settings {
+            EmptyView() // This avoids creating a default window.
         }
     }
 }

@@ -6,6 +6,10 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		CD8A92F42CEE385400D43A73 /* HotKey in Frameworks */ = {isa = PBXBuildFile; productRef = CD8A92F32CEE385400D43A73 /* HotKey */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXContainerItemProxy section */
 		CD8A92CD2CEE36BE00D43A73 /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
@@ -52,6 +56,7 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				CD8A92F42CEE385400D43A73 /* HotKey in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -78,6 +83,7 @@
 				CD8A92BD2CEE36BD00D43A73 /* clipman */,
 				CD8A92CF2CEE36BE00D43A73 /* clipmanTests */,
 				CD8A92D92CEE36BE00D43A73 /* clipmanUITests */,
+				CD8A92F22CEE385400D43A73 /* Frameworks */,
 				CD8A92BC2CEE36BD00D43A73 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -90,6 +96,13 @@
 				CD8A92D62CEE36BE00D43A73 /* clipmanUITests.xctest */,
 			);
 			name = Products;
+			sourceTree = "<group>";
+		};
+		CD8A92F22CEE385400D43A73 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Frameworks;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -112,6 +125,7 @@
 			);
 			name = clipman;
 			packageProductDependencies = (
+				CD8A92F32CEE385400D43A73 /* HotKey */,
 			);
 			productName = clipman;
 			productReference = CD8A92BB2CEE36BD00D43A73 /* clipman.app */;
@@ -195,6 +209,9 @@
 			);
 			mainGroup = CD8A92B22CEE36BD00D43A73;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				CD8A92F12CEE37CC00D43A73 /* XCRemoteSwiftPackageReference "HotKey" */,
+			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = CD8A92BC2CEE36BD00D43A73 /* Products */;
 			projectDirPath = "";
@@ -541,6 +558,25 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		CD8A92F12CEE37CC00D43A73 /* XCRemoteSwiftPackageReference "HotKey" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/soffes/HotKey";
+			requirement = {
+				branch = main;
+				kind = branch;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		CD8A92F32CEE385400D43A73 /* HotKey */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = CD8A92F12CEE37CC00D43A73 /* XCRemoteSwiftPackageReference "HotKey" */;
+			productName = HotKey;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = CD8A92B32CEE36BD00D43A73 /* Project object */;
 }
